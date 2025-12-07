@@ -186,7 +186,7 @@ def TrainImages():#defining the function
         mess.showerror("No registrations","Please register someone first.")
         return
     Recognizer.train(faces,np.array(ID))
-    Recognizer.save("")
+    Recognizer.save("/Users/sandeepkaushal/Computer Vision/FaceRecognitionBasedAttendanceSys/TrainingImageLabel/Trainer.yml")
     mess.showinfo("Success","Profile Saved and File created successfully.")
     message1.configure(text = "Profile Saved successfully")#telling user that the profile has been saved
     message.configure(text = "Total Registrations till now"+str(len(set(ID))))
